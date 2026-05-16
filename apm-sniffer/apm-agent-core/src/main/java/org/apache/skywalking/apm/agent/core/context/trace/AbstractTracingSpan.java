@@ -47,7 +47,8 @@ public abstract class AbstractTracingSpan implements AbstractSpan {
      */
     protected int spanId;
     /**
-     * Parent span id starts from 0. -1 means no parent span.
+     * Parent span id starts from 0. 
+     * -1 means no parent span.
      */
     protected int parentSpanId;
     protected List<TagValuePair> tags;
